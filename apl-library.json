@@ -1,0 +1,20 @@
+{
+  "name": "chardet",
+  "package": "chardet",
+  "version": "1.0.0",
+  "title": "مكتبة chardet — كشف ترميز النص للغة APL",
+  "description": "كشف ترميز النص. كلمات عربية للغة APL تلف حزمة chardet.",
+  "entry": "chardet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "chardet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "chardet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-chardet"
+}
